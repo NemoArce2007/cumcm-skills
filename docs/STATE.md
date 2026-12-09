@@ -1,6 +1,6 @@
 # STATE.md — contest-state.json
 
-赛题工作区根目录放一份 `contest-state.json`。本 skills 仓库的 `templates/contest-state.json` 是 schema 说明，复制到赛题仓库后填写。
+赛题工作区根目录的 `contest-state.json` 由 [`setup-cumcm-skills`](../skills/setup-cumcm-skills/SKILL.md) 根据用户设置创建。仓库中的 [`templates/contest-state.json`](../templates/contest-state.json) 定义状态文件的 JSON Schema。
 
 ## 读写权
 
