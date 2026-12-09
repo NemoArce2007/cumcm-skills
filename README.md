@@ -46,7 +46,7 @@ winget install --id OpenJS.NodeJS.LTS -e
 
 ### 2. 安装 CUMCM Skills
 
-Node.js 安装完成后，运行：
+确认 `node --version` 显示 22.20 或更新版本，然后在赛题目录运行：
 
 ```bash
 npx skills add NemoArce2007/cumcm-skills
@@ -60,7 +60,7 @@ npx skills add NemoArce2007/cumcm-skills
 
 完成 Skills 选择后，安装程序会显示常用的 Agent；如果列表中没有你使用的 Agent，可以在 **Additional agents** 区域继续查找并勾选。
 
-在你和 Agent 交互中记得把 `setup-cumcm-skills` 勾上。各 Agent 会把文件放哪里，请见 [docs/INSTALL.md](docs/INSTALL.md)。
+首次初始化请勾选 `setup-cumcm-skills`。如果希望同时生成论文空模板，请一并勾选 `paper-write`。各 Agent 的安装路径见 [docs/INSTALL.md](docs/INSTALL.md)。
 
 ### 4. 在赛题目录中初始化
 

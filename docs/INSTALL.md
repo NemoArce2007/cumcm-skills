@@ -4,11 +4,13 @@
 
 ## 推荐：skills CLI（多 Agent）
 
+请使用 Node.js 22.20 或更新版本，在赛题目录运行：
+
 ```bash
 npx skills add NemoArce2007/cumcm-skills
 ```
 
-在交互里勾选本仓库技能，并选择要安装的 Agent。请把 `setup-cumcm-skills` 装上。
+在交互里勾选本仓库技能，并选择要安装的 Agent。首次初始化需要 `setup-cumcm-skills`，论文模板随 `paper-write` 安装。安装这两个技能时请选择同一个 Agent 和安装范围。
 
 更新：
 
@@ -23,11 +25,11 @@ npx skills update
 | Agent | `--agent` 提示 | 项目目录 | 用户目录 |
 | --- | --- | --- | --- |
 | Claude Code | `claude-code` | `.claude/skills/` | `~/.claude/skills/` |
-| Codex | `codex` | `.agents/skills/` | `~/.codex/skills/` |
+| Codex | `codex` | `.agents/skills/` | `~/.agents/skills/` |
 | Cursor | `cursor` | `.agents/skills/` | `~/.cursor/skills/` |
 | TRAE / TRAE CN | `trae` / `trae-cn` | `.trae/skills/` | `~/.trae/skills/` 或 `~/.trae-cn/skills/` |
 | OpenClaw | `openclaw` | `skills/` | `~/.openclaw/skills/` |
-| Hermes Agent | `hermes` 或 universal | `.agents/skills/` | 以客户端文档为准 |
+| Hermes Agent | `hermes-agent` | `.hermes/skills/` | `~/.hermes/skills/` |
 | DeepSeek Harness | universal | `.agents/skills/` | 以客户端文档为准 |
 | Workbuddy | universal | `.agents/skills/` | 以客户端文档为准 |
 | 其他 SKILL.md 客户端 | `universal` | `.agents/skills/` | `~/.config/agents/skills/` |
